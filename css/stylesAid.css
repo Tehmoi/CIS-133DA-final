@@ -1,0 +1,142 @@
+/* 
+Author: Tehmoi Richards 
+Course: 133DA 36805
+Lesson: 14 Final Project
+*/
+
+h1{
+    text-align: center;
+}
+body {
+    background-color: rgb(131, 74, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+#wrapper {
+    background-color: tan;
+    margin-top: 30px;
+}
+/* header styles */
+header {
+    /* sourced iamge at https://www.dreamstime.com/stock-images-reading-image20976584 */
+    background: black url(../images/newBG.jpg)no-repeat center;
+    background-size: cover;
+    width: 70%;
+    padding: 100px 0px 20px 0px;
+    margin: 0 auto;
+    text-align: center;
+    }
+header li{
+    border-width: 3px;
+    border-color: black;
+    font-weight: bold;
+    
+}
+/* Main Style */
+main {
+    width: 70%;
+    padding: 20px 0px;
+    border: 3px;
+    border-left: 3px white;
+    border-right: 3px white;
+    margin: 0 auto;
+    
+}
+/* section styles */
+.flexit{
+    width: fit-content;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    /* I had to dig for a solution. By using the parent tag to contain the divs below
+    it can structure them like the example.  
+    grid-template-columns uses the provided '2' to take up 2 coloumns
+    the 1fr is to say that each coloumn takes up 1 space in the grid
+    Since there is a predefined amount of coloumns the fr will always give even space.*/
+
+    justify-content: center;
+    /* No smooth way to center the contents of the divs like the example.
+    best to use percentage so It remains a flexable amount for computers. */
+}
+/* Nav styles */
+nav {
+    top: 0;
+    position: fixed;
+    width: 100%;
+}
+nav ul {
+    text-align: left;
+    list-style-type: none;
+    background-color: rgb(131, 74, 0);
+    overflow: hidden;
+    padding: 0 0 10px 0;
+    margin: 0;
+    margin-left: auto;
+}
+nav li {
+    float: left;
+}
+nav a {
+    margin: 10px;
+    padding: 2px;
+    color: #ddf3f2;
+    text-decoration: none;
+}
+nav a:hover, nav .right a:hover{
+ color: black;
+ background-color: white;
+}
+nav .right {
+    /* removing its status on the far right. I want to condense the header 
+    but i still need it to be highlighted*/
+    background-color: #f15959;
+    color: #000000;
+    
+}
+nav .active {
+    background-color: #ffffff;
+    color: #000000;
+}
+/* Footer Styles */
+footer{
+    background-color: rgb(109, 38, 38);
+    
+    text-align: center;
+}
+footer a{
+    color: gold;
+}
+/* For AID page specifically. this is to make it more palatable for the 
+sections about our allies. */
+.flexit{
+    width: fit-content;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+
+    justify-content: center;
+}
+
+div .card1{
+    /* background-color: white; */
+    width: 90%;
+    padding: 0px;
+    margin: 20px;
+}
+div img{
+    float: left;
+    background-color: rgb(255, 102, 0);
+    
+    margin-right: 5px;
+    padding: 1%;
+
+}
+
+div img:hover{
+    opacity: 50%;
+}
+/* The seperations of card and card1 are how i achieve two in same row. */
+div .card1 h2, div .card1 p {
+    display: flex;
+    font-size: medium;
+    margin: 0%;
+    padding: 10px;
+}

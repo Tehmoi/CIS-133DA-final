@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        Course: CIS133DA
+        Section: #36805
+        Lesson:  14
+    -->
+    <title>Projects</title>
+    <meta charset="UTF-8">
+    <meta name="author" content="Tehmoi Richards">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav>
+                <ul>
+                    <li><a href="index.html" >Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="Achievments.html">Achievments</a></li>
+                    <li><a href="Aid.html">Our Allies</a></li>
+                    <li class="right"><a href="donate.html">Donate Today</a></li>
+                    <li><a href="mail.html" >email</a></li>
+                    <li><a href="Policy.html">Policy</a></li>
+                    <li><a href="Projects.html"class="active">Projects</a></li>
+
+                    <!-- could use font awesome to apply an letter image next to the email here using the <i class="fa-regular fa-envelope"></i> -->
+                </ul>
+            </nav>
+            <div id="wrapper">
+        <header>
+            
+            
+        </header>
+        <h1>Feed The Youth Org</h1>
+        <main>
+           <p id="ourMission"></p>
+           
+           <br><br>
+
+           <p>
+            <a href="about.html">First and Second JS</a>: The about section had one major piece of JS that I did. It was the next and back buttons for the text.
+            The idea behind it was that I wanted a site to be easily navigable for someone with a physical disability. So having a next and Back button for 
+            my wall of text made sense to me. It's a simple use of functions to check for an active div, to hide the visible one and slot the next one in the rotation
+
+           </p> <br>
+           <p>
+            <a href="index.html">The Third</a>: Is a bit less obvious. But it's the footer and header messages on my pages. They are all, with the exception of the About page) are 
+            javascript variables that are plugged into the pages with innterHTML. I got the idea from my udemy course on web development. Each page had a template 
+            that it would call upon for the headers and footers, that were give styles by the styles.css This method makes it easier to get the footer to be consistent. Although,
+            I couldnt get this to work by using pure Jquery. It is an odd feature, but I kept getting null property errors when using it. <br> 
+            document.getElementById('ourMission'); is fine, however $('#ourMission') or 'foo' would result in errors. 
+           </p> <br>
+           <p>
+            <a href="donate.html">The fourth</a>: The event handling during the form section in the Donation Page is a simple e.preventDefault(), accompanied by an alert.
+            The form needs to submit and simulate actually taking information. I didn't provide the mandatory nature of the form, because it would be too redundant to past 
+            assignments. I found the using that would just clutter my main.js Also by not repeating the page. The 'wantDono.is(':checked')' Jquery doesnt need to be 
+            done again to observe the form. 
+            
+           </p> <br>
+           <p>
+            The Fifth: The functions that showed and hid objectes, like the <a href="about.html">back and next</a>  as well as the <a href="donate.html">donation check</a>
+            I used these functions mostly for the sake of practicality. Although the donation button isn't needed. I like the idea of using it.
+           </p>
+
+        </main>
+        <footer >
+            <p id="foo"></p>
+            <!-- It likes the DOM model but not the Jquery for accessing this -->
+         </footer>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

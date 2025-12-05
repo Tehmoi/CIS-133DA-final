@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        Course: CIS133DA
+        Section: #36805
+        Lesson:  14
+    -->
+    <title>About Us</title>
+    <meta charset="UTF-8">
+    <meta name="author" content="Tehmoi Richards">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav>
+                <ul>
+                    <li><a href="index.html" >Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="Achievments.html">Achievments</a></li>
+                    <li><a href="Aid.html">Our Allies</a></li>
+                    <li class="right"><a href="donate.html">Donate Today</a></li>
+                    <li><a href="mail.html">email</a></li>
+                    <li><a href="Policy.html">Policy</a></li>
+                    <li><a href="Projects.html">Projects</a></li>
+
+
+                </ul>
+            </nav>
+            <div id="wrapper">
+        <header>
+           
+            
+        </header>
+        <h1>Feed The Youth Org.</h1>
+        <main>
+           <div id="ourMission"></div>
+           <br> <br>
+           <div> 
+            <button class="back" onclick="prevP()" style="margin: 10px; width: 60px;" >back</button><button class="next" onclick="nextP()" style="margin: 10px; width: 60px;"> next</button>
+
+            <!-- I needed all of these stacked. This was part of the idea of it being accessible. The lack of a need to scroll. -->
+           <div class="part1">Born in Chandler Arizona in 2021, FTY has been dedicated to the ideals of a more kind world. Our founders saw the growing
+            epidemic of homelessness and hunger plaguing the American youth. We aspire to branch out of Arizona and into more states in the coming years. We see this land is said to be,
+            "<i>the home of the brave and land of the free</i>", and we asked one simple question. 
+            how can such a nation allow such suffering to exist? It's a question we want to eliminate.
+           </div>
+           <div class="part1" style="display: none;">
+            We understand that the problems we tackle are interconnected. With our modern world, it is education
+            and money are some of the greatest factors in our standard of living. So to fight for better living standards
+            we must be proactive in aiding people as soon as possible, while educating them on what programs are available to them.
+            To accomplish our three main goals, we partner with other organizations that focus on similar goals, we join them and supplement
+            the aid by providing the elements that they miss. For instance, if we work with a foodbank, we bring extra food but also information on 
+            other economic aids for parents, and help them understand the forms needed.  
+         </div>
+         <div class="part1" style="display: none;">
+            Our first goal focused on working with impoverished communities to help them keep the lights on and their pantries supplied.
+            In our modern world it is important to have a safe and reliable roof over our heads, to feel at ease, and allow ourselves
+            the mental space to pursue goals. We partner with housing charities and government organizations, to help renters, 
+            and owners offering communal and monitary aid.
+         </div>
+         <div class="part1" style="display: none;">
+            High levels of literacy and reading comprehension are essential for the modern era. Adults are having trouble understanding basic forms,
+            understanding prescription labels, and other comprehensive tasks. Illiteracy is prevelant in American prsions as well, with 3 out of 5 prisoners
+            having issues reading. According to the Nation Literacy Institute, 85% of juvenile offenders have trouble reading, and states are basing their 
+            projections for inmates based on reading tests. It is clear to us, researchers, and other organizations that literacy is major factor in our incarceration rate<small>(1)</small>. <br>
+            This is why we partner with schools, churches, and libraries to host sales and reading events to promote an active community of learning. We use our donations
+            to pay for books,  provide meals, and compensate tutors helping their communities.
+         </div>
+         <div class="part1" style="display: none;">
+            We recognize that a stable home and literacy are important to early child development. We believe the best way to lower crime, is to provide a better
+            standard of living. Yet when people do have a roof over their head, they can't focus on learning with the gnawing hunger pains of a lack of food.  Which
+            is why we are proud to work alongside organizations like Feeding America. By providing a platform for communities to not only be informed and well fed, 
+            we can positively impact communities and fight for their success down the line. 
+         </div>
+         <div class="part1" style="display: none;">Hunger and homelessness are aspects of our lives that are unjustly held up by greed and a system that refuses to act. We are one of the largest food 
+            exporters in the world, but we still have hungry mouths to feed while also wasting <a href="https://www.usda.gov/about-food/food-safety/food-loss-and-waste/why-should-we-care-about-food-waste">133 billion pounds</a> of food waste back in 2015. We find this unacceptable, and want 
+            to feed the hungry, make families feel secure, and make kids confident readers. 
+         </div>
+        </div>
+        <!-- end of div all above divs should be stacked -->
+
+        <div id="slideshow">
+            <div>
+            <img src="images/clipart23868.png" alt="Transparent picture of a home">
+            </div>
+            <div>
+                <img src="images/pngimg.com - book_PNG2112.png" alt="pngimg.com - book_PNG2112.png">
+            </div>
+            <div>
+                <img src="images/food_clipart123060.png" alt="Transparent sandwich image">
+            </div>
+        </div>
+        </main>
+        <footer>
+            <p><small>Photos: Book by <a href="https://pngimg.com/image/2112">https://pngimg.com/image/2112</a><br>
+                House by <a href="https://www.clipartmax.com/middle/m2K9A0b1G6H7Z5m2_pix-for-clipart-house-outline-clip-art-library-heart-of-the-home/">www.clipartmax.com</a><br>
+                Food by <a href="https://www.clipartmax.com/middle/m2i8K9N4b1b1G6K9_party-food-clipart-sandwich-food-cheese-free-vector-food-clipart/">www.clipartmax.com</a><br>
+                Source 1: <a href="https://www.thenationalliteracyinstitute.com/post/literacy-statistics-2022-2023#:~:text=Approximately%2040%25%20of%20students%20across,Struggling%20readers%20suffer%20emotionally.">https://www.thenationalliteracyinstitute.com/</a>
+                <p id="foo"></p>
+                <!-- this ^ was what stopped the slideshow from working. by not having foo in the html
+                 the animation portions of the Jquery model doesn doesnt load. even though the file is reads the buttons, last.   -->
+            </small>Last Modified: <span id="lastModified"></span></p>
+        </footer>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="js/main.js"></script>
+</body>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+        Course: CIS133DA
+        Section: #36805
+        Lesson:  14
+    -->
+    <title>Donations</title>
+    <meta charset="UTF-8">
+    <meta name="author" content="Tehmoi Richards">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav>
+                <ul>
+                    <li><a href="index.html" >Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="Achievments.html">Achievments</a></li>
+                    <li><a href="Aid.html">Our Allies</a></li>
+                    <li class="active2"><a href="donate.html">Donate Today</a></li>
+                    <li><a href="mail.html">email</a></li>
+                    <li><a href="Policy.html">Policy</a></li>
+                    <li><a href="Projects.html">Projects</a></li>
+
+
+                    <!-- could use font awesome to apply an letter image next to the email here using the <i class="fa-regular fa-envelope"></i> -->
+                     <!-- Unsure why, but the Donation letters wont turn black. Strange -->
+                </ul>
+            </nav>
+            <div id="wrapper">
+        <header>
+            
+            
+        </header>
+        <h1>Feed The Youth Org</h1>
+        <main>
+           <p id="ourMission"></p>
+           <br>
+           <p>Cash donations to foodbanks, homeless shelters, and literary are some of the best and easiest ways to support their causes.</p>
+           <br>
+           <table>
+            <tr>
+              <th>Donate</th>
+              <th>Impact</th>
+            </tr>
+            <tr>
+              <td>$1</td>
+              <td>provides 10 meals for food pantries.</td>
+            </tr>
+            <tr>
+              <td>$5</td>
+              <td>provides 50 meals</td>
+            </tr>
+            <tr>
+                <td>$10</td>
+                <td>provides 90 meals, pay for volunters, books, and housing resources </td>
+            </tr>
+            <tr>
+                <td>$20</td>
+                <td>provides 160 meals, pays for volunters, books. Donors get complimentary keychain.</td>
+            </tr>
+            <tr>
+                <td>$30</td>
+                <td>provides 250 meals, pays for volunters, books. Donors get complimentary keychain. Photos of the communities we aid.</td>
+            </tr>
+            <tr>
+                <td>$100</td>
+                <td>900 meals, all previous rewards, and your name on our webpage as a generous tiered donor.</td>
+            </tr>
+            <tr>
+                <td>$500</td>
+                <td>4000 meals, all previous rewards, and your name on our webpage as a benevelant tiered donor.</td>
+            </tr>
+            <tr>
+                <td>$1,000</td>
+                <td>9000 meals, all previous rewards, and your name on our webpage as a 'Pure Hearted'tiered donor.</td>
+            </tr>
+          </table>
+          <p>All donors are eligible to recieve christmas cards during the holiday season. </p>
+          <input id="donoQ" type="checkbox" onclick="donoCheck()" name="donoQ">
+          <label for="donoQ">Open Donation form?</label>
+          <!-- ALWAYS have label, name, and ID be the same for inputs. so everything works. -->
+          <form action="" class="donoInput" style="display: none;">
+            <fieldset>
+                <Legend >Donate Here</Legend>
+    
+                <input class="input" type="text" placeholder="First Name" id="fName"> <br>
+                <input class="input" type="text" placeholder="address" id="addy"><br>
+                <input class="input" type="text" placeholder="City" id="cityAdd"><br>
+                <input class="input" type="text" placeholder="State" id="stateAdd"><br>
+                <input class="input" type="text" placeholder="Zipcode" id="zip"><br>
+                <!-- <label for="ccn">Credit Card Number:</label> -->
+                <input id="ccn" type="tel" inputmode="numeric" pattern="[0-9\s]{13,19}" 
+                autocomplete="cc-number" maxlength="19" 
+                placeholder="xxxx xxxx xxxx xxxx" required> <br>
+                <input  type="number" min="1" max = "1000" step = "1" name="Money"> <label for="Money">Amount</label><br>
+                <input id="submit-alert-dono" class="input" type="submit"><br>
+                <button id="clear-submission" type="button">Clear </button>
+           </fieldset>
+          </form>
+        
+        </main>
+        <footer >
+            <p id="foo"></p>
+         </footer>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

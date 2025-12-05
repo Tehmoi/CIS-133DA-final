@@ -1,0 +1,178 @@
+/* 
+Author: Tehmoi Richards 
+Course: 133DA 36805
+Lesson: 14 Final Project
+*/
+
+
+body {
+    background-color: rgb(131, 74, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+h1{
+    text-align: center;
+}
+#wrapper {
+    background-color: tan;
+    margin-top: 30px;
+}
+/* header styles */
+header {
+    /* sourced iamge at https://www.dreamstime.com/stock-images-reading-image20976584 */
+    background: black url(../images/newBG.jpg)no-repeat center;
+    background-size: cover;
+    width: 70%;
+    padding: 100px 0px 20px 0px;
+    margin: 0 auto;
+    text-align: center;
+    }
+header li{
+    border-width: 3px;
+    border-color: black;
+    font-weight: bold;
+    
+}
+/* Main Style */
+main {
+    width: 70%;
+    padding: 20px 0px;
+    border: 3px;
+    border-left: 3px white;
+    border-right: 3px white;
+    margin: 0 auto;
+    
+}
+/* section styles */
+.flexit{
+    width: fit-content;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    /* I had to dig for a solution. By using the parent tag to contain the divs below
+    it can structure them like the example.  
+    grid-template-columns uses the provided '2' to take up 2 coloumns
+    the 1fr is to say that each coloumn takes up 1 space in the grid
+    Since there is a predefined amount of coloumns the fr will always give even space.*/
+
+    justify-content: center;
+    /* No smooth way to center the contents of the divs like the example.
+    best to use percentage so It remains a flexable amount for computers. */
+}
+/* Nav styles */
+nav {
+    z-index: 1 !important; 
+    /* allows the navbar to go over the slideshow animation, allowing links to be clicked.
+    !important overrides any other rules that apply to the same object. think of it as CSS chooses THIS one instead of all others. */
+    top: 0;
+    position: fixed;
+    width: 100%;
+}
+nav ul {
+    text-align: left;
+    list-style-type: none;
+    background-color: rgb(131, 74, 0);
+    overflow: hidden;
+    padding: 0 0 10px 0;
+    margin: 0;
+    margin-left: auto;
+}
+nav li {
+    float: left;
+}
+nav a {
+    margin: 10px;
+    padding: 2px;
+    color: #ddf3f2;
+    text-decoration: none;
+}
+nav a:hover, nav .right a:hover{
+ color: black;
+ background-color: white;
+}
+nav .right {
+    /* removing its status on the far right. I want to condense the header 
+    but i still need it to be highlighted*/
+    background-color: #756400;
+    color: #000000;
+    
+}
+nav .active {
+    background-color: #ffffff;
+    color: #000000;
+}
+nav .active2 {
+    background-color: rgb(2, 87, 90);
+    color: #000000;
+}
+/* Footer Styles */
+footer{
+    background-color: rgb(109, 38, 38);
+    
+    text-align: center;
+}
+footer a{
+    color: gold;
+}
+
+/* FOR Achievements PAGE */
+div .accolades{
+    font-weight: bold;
+    color: white;
+    font-size: larger;
+    padding: 10px;
+    margin: 10px;
+    border-style: solid;
+    border: 1px 0px solid ;
+    background-color: olive;
+}
+
+/* slideshow section */
+#slideshow{
+    z-index: ;
+    margin: 80px auto;
+    position: relative;
+    height: 300px;
+    width: 300px;
+    padding: 10px;
+    box-shadow: 0px 0px 20px black ;
+}
+#slideshow div img{
+    height:300px ;
+    width: 300px;
+}
+/* Slideshow suddenly stopped working. Unknown cause. the JS was never changed. */
+#slideshow div{
+    position: absolute;
+    size: 10px;
+}
+
+/*Table Styles **/
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: #000000 thin solid;
+    background-color: rgb(160, 160, 0);
+    padding: 5px;
+}
+
+th {
+    background-color: rgb(182, 118, 0);
+    color: #ffffff;
+    padding: 10px;
+    border-bottom: #000000 medium solid; /*Step #7*/
+}
+
+.left_label {
+    border-right: #000000 medium solid; /*Step #8 - need to apply class to labels*/
+}
+
+/* Donation and email styles */
+
+fieldset input{
+    padding: 5px;
+    margin: 5px;
+}
